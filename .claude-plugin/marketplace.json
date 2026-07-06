@@ -1,0 +1,22 @@
+{
+  "name": "supragent",
+  "owner": {
+    "name": "SuprAgent",
+    "email": "sibi@supragent.ai",
+    "url": "https://supragent.ai"
+  },
+  "metadata": {
+    "description": "SuprAgent tools for Claude Code — build and embed AI agents into your app.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "build-with-supragent",
+      "source": "./build-with-supragent",
+      "description": "Build, configure, and embed SuprAgent AI agents into your app over the SuprAgent MCP (OAuth; no key handled by the model).",
+      "version": "1.0.0",
+      "author": { "name": "SuprAgent" },
+      "keywords": ["supragent", "agents", "mcp", "embed", "chatbot", "voice"]
+    }
+  ]
+}

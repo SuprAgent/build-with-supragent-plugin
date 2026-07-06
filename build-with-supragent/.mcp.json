@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "supragent": {
+      "type": "http",
+      "url": "https://api.supragent.ai/api/v1/mcp"
+    }
+  }
+}

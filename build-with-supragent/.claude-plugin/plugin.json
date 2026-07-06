@@ -1,0 +1,8 @@
+{
+  "name": "build-with-supragent",
+  "description": "Build, configure, and embed SuprAgent AI agents (chat UI Agents + browser-copilot App Agents) into your own app — intake-first, over the SuprAgent MCP. Bundles the build skill and the SuprAgent MCP connector (OAuth login; no API key handled by the model).",
+  "version": "1.0.0",
+  "author": { "name": "SuprAgent", "email": "sibi@supragent.ai" },
+  "homepage": "https://supragent.ai",
+  "keywords": ["supragent", "agents", "mcp", "chatbot", "voice", "copilot", "embed", "no-code"]
+}
